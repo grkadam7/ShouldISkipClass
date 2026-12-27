@@ -123,7 +123,7 @@ live demo: **https://should-i-skip-class-ai.onrender.com/**
 
 ## 📄 License
 
-MIT License — do whatever you want with it!
+The original application code is available under the [MIT License](LICENSE). Include the copyright and permission notices in copies or substantial portions. The bundled development tools have [separate notices](THIRD_PARTY_NOTICES.md). External AI models and services retain their own terms.
 
 ---
 
